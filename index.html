@@ -365,7 +365,7 @@ footer b{color:#fff}
         <div class="anchor">De <s>R$ 297</s> por</div>
         <div class="price">R$ 197 <small>pagamento único</small></div>
         <p style="color:#A9B7CF;font-size:13px;margin-top:8px">ou 12x no cartão · PIX e boleto</p>
-        <a class="btn" style="margin-top:22px" href="https://pay.hotmart.com/H108980063U" rel="noopener">Quero o kit agora</a>
+        <a class="btn" style="margin-top:22px" href="https://pay.hotmart.com/H108980063U?sck=site-oficial&amp;utm_source=site-oficial&amp;utm_medium=pagina-vendas&amp;utm_campaign=sap-exam-kit&amp;utm_content=cta-oferta" rel="noopener">Quero o kit agora</a>
         <div class="guarantee">
           <div style="font-size:18px;color:var(--cyan)">✓</div>
           <div>
@@ -400,5 +400,27 @@ footer b{color:#fff}
   </div>
 </footer>
 
+<script>
+(function(){
+  var q = new URLSearchParams(window.location.search);
+  var clean = function(v){ return String(v).replace(/_/g,'-').slice(0,30); };
+  var get = function(k){ var v = q.get(k); return v ? clean(v) : ''; };
+  var source = get('utm_source') || get('src') || get('sck') || 'site-oficial';
+  var p = {
+    sck: get('sck') || source,
+    utm_source: get('utm_source') || source,
+    utm_medium: get('utm_medium') || 'pagina-vendas',
+    utm_campaign: get('utm_campaign') || 'sap-exam-kit',
+    utm_content: get('utm_content') || 'cta-oferta'
+  };
+  var term = get('utm_term'); if (term) p.utm_term = term;
+  var links = document.querySelectorAll('a[href*="pay.hotmart.com/H108980063U"]');
+  for (var i = 0; i < links.length; i++) {
+    var u = new URL(links[i].href);
+    for (var k in p) { if (p[k]) u.searchParams.set(k, p[k]); }
+    links[i].href = u.toString();
+  }
+})();
+</script>
 </body>
 </html>
