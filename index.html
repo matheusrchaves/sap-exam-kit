@@ -134,6 +134,10 @@ p{color:var(--slate)}
 footer{background:var(--navy);color:#8FA3C0;padding:46px 0;font-size:12px}
 footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer b{color:#fff}
+.nav .navr{display:flex;align-items:center;gap:20px}
+.nav .navl{color:#C6D6EC;font-size:13px;font-weight:700;text-decoration:none}
+.nav .navl:hover{color:#fff}
+@media (max-width:640px){.nav .navl{display:none}.nav .navr{gap:12px}}
 
 /* responsive */
 @media (max-width:900px){
@@ -160,7 +164,10 @@ footer b{color:#fff}
 <nav class="nav">
   <div class="wrap">
     <div class="brand">SAP Master Data <span>Exam Kit</span></div>
-    <a class="cta" href="#oferta">Quero o kit</a>
+    <div class="navr">
+      <a class="navl" href="catalogo.html">Catálogo</a>
+      <a class="cta" href="#oferta">Quero o kit</a>
+    </div>
   </div>
 </nav>
 
@@ -395,7 +402,7 @@ footer b{color:#fff}
 
 <footer>
   <div class="wrap">
-    <div><b>SAP Master Data Exam Kit</b> · Matheus Chaves</div>
+    <div><b>SAP Master Data Exam Kit</b> · Matheus Chaves · <a href="catalogo.html" style="color:#fff;text-decoration:underline">Catálogo completo</a> · <a href="livros.html" style="color:#fff;text-decoration:underline">Livros impressos</a></div>
     <div style="max-width:640px">SAP, S/4HANA, C_TS452 e C_TS413 são marcas da SAP SE. Este material é independente e não é afiliado, patrocinado ou endossado pela SAP. Nenhuma nota de aprovação é garantida.</div>
   </div>
 </footer>
