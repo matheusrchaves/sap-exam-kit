@@ -1,248 +1,32 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Livros impressos SAP Master Data — kits por idioma</title>
-<meta name="description" content="SAP EAM Master Data e SAP MM Master Data em edição impressa. Kits em português, inglês e espanhol com 10% de desconto em cada livro.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<title>Página movida — SAP Master Data Series</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://matheusrchaves.github.io/sap-master-data-series/livros.html">
+<meta http-equiv="refresh" content="0; url=https://matheusrchaves.github.io/sap-master-data-series/livros.html">
+<script>
+(function () {
+  var target = "https://matheusrchaves.github.io/sap-master-data-series/livros.html";
+  window.location.replace(target + window.location.search + window.location.hash);
+})();
+</script>
 <style>
-:root{--navy:#0A1A3E;--royal:#024C9E;--ink:#14213D;--slate:#44546F;--line:#DCE4F0;--bg:#F4F7FB;--soft:#EEF4FB}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.wrap{width:min(1120px,92vw);margin:0 auto}
-.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-.brand{font-weight:800;color:var(--navy);letter-spacing:-.01em;font-size:16px;text-decoration:none}
-.brand span{color:var(--royal)}
-.top nav{display:flex;gap:18px;font-size:14px;font-weight:600;color:var(--slate)}
-.top nav a{text-decoration:none}
-.top nav a:hover{color:var(--royal)}
-.hero{background:radial-gradient(900px 420px at 85% 10%,#16407F 0%,transparent 55%),linear-gradient(135deg,#07132E 0%,#0A2350 55%,#0E3573 100%);color:#fff;padding:64px 0 66px}
-.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#8FD5FF;margin-bottom:12px}
-.hero h1{font-size:clamp(30px,4.5vw,48px);line-height:1.08;letter-spacing:-.02em;margin:0 0 14px;max-width:840px}
-.hero p{font-size:17px;color:#CBD9EC;max-width:740px;margin:0 0 22px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#E7F2FF;padding:7px 12px;border-radius:999px;font-size:12.5px;font-weight:600}
-section{padding:46px 0 0}
-.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
-.step .n{width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
-.step h3{margin:0 0 6px;font-size:16px;color:var(--navy)}
-.step p{margin:0;font-size:13.5px;color:var(--slate)}
-.kits-head{margin:46px 0 0;display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.kits-head h2{font-size:26px;letter-spacing:-.02em;color:var(--navy);margin:0}
-.kits-head p{margin:0;color:var(--slate);font-size:14px}
-.kit{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;margin:20px 0 0;box-shadow:0 14px 40px rgba(10,26,62,.06)}
-.kit-head{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:20px 26px;background:linear-gradient(95deg,#0A1A3E,#123C7C);color:#fff}
-.kit-head h3{margin:0;font-size:22px;letter-spacing:-.01em}
-.kit-head .sub{display:block;color:#A9C4E8;font-size:12.5px;font-weight:600;margin-top:3px}
-.coupon{border:1.5px dashed rgba(255,255,255,.45);border-radius:12px;padding:8px 14px;background:rgba(255,255,255,.08)}
-.coupon small{display:block;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#9CC9F5;font-weight:700}
-.coupon strong{font-size:18px;letter-spacing:.04em;color:#fff}
-.books{display:grid;grid-template-columns:1fr 1fr}
-.book{display:flex;gap:20px;padding:24px 26px}
-.book + .book{border-left:1px solid var(--line)}
-.book img{width:148px;height:auto;border-radius:8px;box-shadow:0 10px 24px rgba(10,26,62,.22);flex:0 0 auto}
-.book .info{min-width:0;display:flex;flex-direction:column}
-.book .tag{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--royal);margin-bottom:6px}
-.book h4{margin:0 0 6px;font-size:19px;letter-spacing:-.01em;color:var(--navy)}
-.book .sub{font-size:13px;color:var(--slate);margin:0 0 10px}
-.specs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
-.specs span{background:var(--soft);color:#28456F;font-size:11.5px;font-weight:600;padding:4px 8px;border-radius:6px}
-.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:2px}
-.price .old{font-size:13px;color:#7A879D;text-decoration:line-through}
-.price .new{font-size:24px;font-weight:800;color:var(--navy);letter-spacing:-.02em}
-.price .off{font-size:11px;font-weight:800;background:#E6F6EF;color:#0B7A53;padding:3px 7px;border-radius:999px}
-.pix{font-size:11.5px;color:#6B7A90;margin:0 0 14px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--royal);color:#fff;text-decoration:none;font-weight:700;font-size:14px;border-radius:10px;padding:12px 16px;text-align:center;transition:background .15s;margin-top:auto}
-.btn:hover{background:#023A7A}
-.btn svg{width:15px;height:15px;flex:0 0 auto}
-.kit-foot{background:#F3F6FB;border-top:1px solid var(--line);padding:14px 26px;font-size:12.5px;color:var(--slate);display:flex;gap:8px 18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-.kit-foot b{color:var(--navy)}
-.note{margin-top:26px;background:#FFF9E8;border:1px solid #F0DFAE;border-radius:14px;padding:16px 18px;font-size:13px;color:#5C4A18}
-.note b{color:#3F320D}
-footer{margin-top:46px;border-top:1px solid var(--line);padding:26px 0 38px;color:#6B7A90;font-size:12.5px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer a{color:var(--royal);text-decoration:none;font-weight:600}
-@media (max-width:860px){
-  .how{grid-template-columns:1fr}
-  .books{grid-template-columns:1fr}
-  .book + .book{border-left:0;border-top:1px solid var(--line)}
-  .book img{width:120px}
-  .hero{padding:44px 0 46px}
-  .kit-head{padding:18px 18px}
-  .book{padding:18px}
-  .kit-foot{padding:12px 18px}
-}
-@media (max-width:520px){
-  .book{flex-direction:column}
-  .book img{width:160px}
-  .top nav{display:none}
-}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#0A1A3E;color:#fff;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:24px}
+  .box{max-width:560px;line-height:1.55}
+  .k{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#3FB9E8;font-weight:700;margin-bottom:10px}
+  h1{font-size:28px;letter-spacing:-.02em;margin:0 0 10px}
+  p{margin:0 0 14px;color:#C9D8EC;font-size:15px}
+  a{color:#3FB9E8;font-weight:700}
 </style>
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="./">SAP Master Data <span>Series</span></a>
-    <nav>
-      <a href="catalogo.html">Catálogo</a>
-      <a href="#kits">Kits</a>
-      <a href="#pt">Português</a>
-      <a href="#en">English</a>
-      <a href="#es">Español</a>
-      <a href="./">Kit de estudos</a>
-    </nav>
-  </div>
-</header>
-
-<section class="hero">
-  <div class="wrap">
-    <div class="eyebrow">Edições impressas · SAP Master Data Series</div>
-    <h1>Os guias de Master Data SAP EAM e SAP MM na sua estante</h1>
-    <p>Os dois livros da série em edição impressa, em português, inglês e espanhol. Escolha o idioma e monte seu kit com <b>10% de desconto em cada livro</b> usando o cupom do idioma.</p>
-    <div class="chips">
-      <span class="chip">2 livros por kit</span>
-      <span class="chip">10% em cada livro</span>
-      <span class="chip">Impressão sob demanda · UICLAP</span>
-      <span class="chip">Frete calculado no checkout</span>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="how">
-      <div class="step"><div class="n">1</div><h3>Escolha o idioma do kit</h3><p>Cada kit reúne os dois títulos da série: SAP EAM Master Data (Livro 1) e SAP MM Master Data (Livro 2).</p></div>
-      <div class="step"><div class="n">2</div><h3>Use o mesmo cupom nos dois livros</h3><p>O cupom de 10% já vai aplicado no link de cada livro. Se ele não aparecer no checkout, digite o código do idioma no campo de cupom.</p></div>
-      <div class="step"><div class="n">3</div><h3>Dois pedidos, um em cada checkout</h3><p>A Hotmart fatura e envia cada livro separadamente. A produção é sob demanda pela UICLAP (até 7 dias úteis) e o frete é calculado no checkout.</p></div>
-    </div>
-
-    <div class="kits-head" id="kits">
-      <h2>Kits por idioma</h2>
-      <p>Preços em reais (BRL). Parcelamento em até 12x com taxas para o comprador.</p>
-    </div>
-
-    <section class="kit" id="pt">
-      <div class="kit-head">
-        <div><h3>Kit Português</h3><span class="sub">SAP Master Data Series · edições em português</span></div>
-        <div class="coupon"><div><small>Cupom do kit · 10% em cada livro</small><strong>KITPT10</strong></div></div>
-      </div>
-      <div class="books">
-        <div class="book">
-          <img src="livros/capa-eam-pt.jpg" alt="Capa do livro SAP EAM Master Data em português" loading="lazy">
-          <div class="info">
-            <div class="tag">Livro 1 · SAP EAM · C_TS413</div>
-            <h4>SAP EAM Master Data</h4>
-            <p class="sub">Estruture Ativos com Dados Confiáveis e Elimine Paradas, Retrabalho e Custos</p>
-            <div class="specs"><span>302 páginas</span><span>16 × 23 cm</span><span>Brochura</span><span>Preto e branco</span></div>
-            <div class="price"><span class="old">R$ 154,90</span><span class="new">R$ 139,41</span><span class="off">-10% com KITPT10</span></div>
-            <p class="pix">Preço com o cupom aplicado. Parcelável em até 12x com taxas para o comprador.</p>
-            <a class="btn" href="https://pay.hotmart.com/L109004586H?offDiscount=KITPT10&amp;sck=kit-pt" target="_blank" rel="noopener">Comprar com o cupom <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
-          </div>
-        </div>
-        <div class="book">
-          <img src="livros/capa-mm-pt.jpg" alt="Capa do livro SAP MM Master Data em português" loading="lazy">
-          <div class="info">
-            <div class="tag">Livro 2 · SAP MM · C_TS452</div>
-            <h4>SAP MM Master Data</h4>
-            <p class="sub">Compre, Estoque e Planeje com Dados Confiáveis e Elimine Retrabalho na Cadeia de Suprimentos</p>
-            <div class="specs"><span>352 páginas</span><span>16 × 23 cm</span><span>Brochura</span><span>Preto e branco</span></div>
-            <div class="price"><span class="old">R$ 158,90</span><span class="new">R$ 143,01</span><span class="off">-10% com KITPT10</span></div>
-            <p class="pix">Preço com o cupom aplicado. Parcelável em até 12x com taxas para o comprador.</p>
-            <a class="btn" href="https://pay.hotmart.com/H109023447A?offDiscount=KITPT10&amp;sck=kit-pt" target="_blank" rel="noopener">Comprar com o cupom <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
-          </div>
-        </div>
-      </div>
-      <div class="kit-foot"><span>Comprando os dois com <b>KITPT10</b>: <b>R$ 282,42</b> no total, em vez de R$ 313,80.</span><span>Dois pedidos separados: a Hotmart fatura e envia cada livro individualmente.</span></div>
-    </section>
-
-    <section class="kit" id="en">
-      <div class="kit-head">
-        <div><h3>Kit English</h3><span class="sub">SAP Master Data Series · English editions</span></div>
-        <div class="coupon"><div><small>Kit coupon · 10% off each book</small><strong>KITEN10</strong></div></div>
-      </div>
-      <div class="books">
-        <div class="book">
-          <img src="livros/capa-eam-en.jpg" alt="Cover of SAP EAM Master Data (English edition)" loading="lazy">
-          <div class="info">
-            <div class="tag">Book 1 · SAP EAM · C_TS413</div>
-            <h4>SAP EAM Master Data</h4>
-            <p class="sub">Build Reliable Asset Data and Eliminate Downtime, Rework, and Cost</p>
-            <div class="specs"><span>296 páginas</span><span>16 × 23 cm</span><span>Brochura</span><span>Preto e branco</span></div>
-            <div class="price"><span class="old">R$ 153,90</span><span class="new">R$ 138,51</span><span class="off">-10% com KITEN10</span></div>
-            <p class="pix">Preço com o cupom aplicado. Parcelável em até 12x com taxas para o comprador.</p>
-            <a class="btn" href="https://pay.hotmart.com/G109005576O?offDiscount=KITEN10&amp;sck=kit-en" target="_blank" rel="noopener">Comprar com o cupom <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
-          </div>
-        </div>
-        <div class="book">
-          <img src="livros/capa-mm-en.jpg" alt="Cover of SAP MM Master Data (English edition)" loading="lazy">
-          <div class="info">
-            <div class="tag">Book 2 · SAP MM · C_TS452</div>
-            <h4>SAP MM Master Data</h4>
-            <p class="sub">Buy, Stock, and Plan with Trusted Data and Eliminate Supply Chain Rework</p>
-            <div class="specs"><span>336 páginas</span><span>16 × 23 cm</span><span>Brochura</span><span>Preto e branco</span></div>
-            <div class="price"><span class="old">R$ 157,90</span><span class="new">R$ 142,11</span><span class="off">-10% com KITEN10</span></div>
-            <p class="pix">Preço com o cupom aplicado. Parcelável em até 12x com taxas para o comprador.</p>
-            <a class="btn" href="https://pay.hotmart.com/T109023331L?offDiscount=KITEN10&amp;sck=kit-en" target="_blank" rel="noopener">Comprar com o cupom <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
-          </div>
-        </div>
-      </div>
-      <div class="kit-foot"><span>Comprando os dois com <b>KITEN10</b>: <b>R$ 280,62</b> no total, em vez de R$ 311,80.</span><span>Dois pedidos separados: a Hotmart fatura e envia cada livro individualmente.</span></div>
-    </section>
-
-    <section class="kit" id="es">
-      <div class="kit-head">
-        <div><h3>Kit Español</h3><span class="sub">SAP Master Data Series · ediciones en español</span></div>
-        <div class="coupon"><div><small>Cupón del kit · 10% en cada libro</small><strong>KITES10</strong></div></div>
-      </div>
-      <div class="books">
-        <div class="book">
-          <img src="livros/capa-eam-es.jpg" alt="Portada del libro SAP EAM Master Data en español" loading="lazy">
-          <div class="info">
-            <div class="tag">Libro 1 · SAP EAM · C_TS413</div>
-            <h4>SAP EAM Master Data</h4>
-            <p class="sub">Construye Datos de Activos Confiables y Elimina Paradas, Retrabajos y Costos</p>
-            <div class="specs"><span>301 páginas</span><span>16 × 23 cm</span><span>Brochura</span><span>Preto e branco</span></div>
-            <div class="price"><span class="old">R$ 154,90</span><span class="new">R$ 139,41</span><span class="off">-10% com KITES10</span></div>
-            <p class="pix">Preço com o cupom aplicado. Parcelável em até 12x com taxas para o comprador.</p>
-            <a class="btn" href="https://pay.hotmart.com/N109005767N?offDiscount=KITES10&amp;sck=kit-es" target="_blank" rel="noopener">Comprar com o cupom <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
-          </div>
-        </div>
-        <div class="book">
-          <img src="livros/capa-mm-es.jpg" alt="Portada del libro SAP MM Master Data en español" loading="lazy">
-          <div class="info">
-            <div class="tag">Libro 2 · SAP MM · C_TS452</div>
-            <h4>SAP MM Master Data</h4>
-            <p class="sub">Compre, Almacene y Planifique con Datos Confiables y Elimine el Retrabajo en la Cadena de Suministro</p>
-            <div class="specs"><span>358 páginas</span><span>16 × 23 cm</span><span>Brochura</span><span>Preto e branco</span></div>
-            <div class="price"><span class="old">R$ 158,90</span><span class="new">R$ 143,01</span><span class="off">-10% com KITES10</span></div>
-            <p class="pix">Preço com o cupom aplicado. Parcelável em até 12x com taxas para o comprador.</p>
-            <a class="btn" href="https://pay.hotmart.com/S109023394O?offDiscount=KITES10&amp;sck=kit-es" target="_blank" rel="noopener">Comprar com o cupom <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
-          </div>
-        </div>
-      </div>
-      <div class="kit-foot"><span>Comprando os dois com <b>KITES10</b>: <b>R$ 282,42</b> no total, em vez de R$ 313,80.</span><span>Dois pedidos separados: a Hotmart fatura e envia cada livro individualmente.</span></div>
-    </section>
-
-    <div class="note">
-      <b>Sobre o cupom e o checkout:</b> o desconto de 10% vale para cada livro do kit, comprado separadamente com o mesmo código. O código já vai no link; se não aparecer aplicado na página de pagamento, digite-o no campo de cupom. Em caso de divergência, vale o valor exibido no checkout da Hotmart. Os livros são produzidos sob demanda pela UICLAP (prazo de produção de até 7 dias úteis, somado ao prazo de transporte). Frete calculado no checkout.
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div style="max-width:680px">
-      SAP, S/4HANA, C_TS452 e C_TS413 são marcas da SAP SE. Este material é independente e não é afiliado, patrocinado ou endossado pela SAP. Nenhuma aprovação em exame é garantida. © 2026 Matheus Chaves.
-    </div>
-    <div><a href="catalogo.html">Catálogo</a> · <a href="./">Kit de estudos</a> · <a href="afiliados.html">Materiais para afiliados</a></div>
-  </div>
-</footer>
+<div class="box">
+  <div class="k">SAP Master Data Series</div>
+  <h1>Este endereço mudou.</h1>
+  <p>O site agora está em <a href="https://matheusrchaves.github.io/sap-master-data-series/livros.html">matheusrchaves.github.io/sap-master-data-series/livros.html</a>. Se você não for redirecionado automaticamente, use o link.</p>
+</div>
 </body>
 </html>
